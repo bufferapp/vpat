@@ -398,8 +398,8 @@ This report does not include Level AAA criteria. Buffer is reporting against WCA
     </tr>
     <tr>
       <td>302.2 With Limited Vision</td>
-      <td>Supports</td>
-      <td>Text contrast, 200% zoom, text spacing, and reflow at narrow widths are supported.</td>
+      <td>Partially Supports</td>
+      <td>Text contrast, 200% zoom and text spacing are supported. At 400% zoom, a feature announcement card can cover the menu button (see 1.4.10).</td>
     </tr>
     <tr>
       <td>302.3 Without Perception of Color</td>
@@ -568,7 +568,7 @@ Buffer is a web application accessed through standard web browsers. It does not 
     </tr>
     <tr>
       <td>4.2.2 Usage with limited vision</td>
-      <td>Supports</td>
+      <td>Partially Supports</td>
       <td>See Section 508 criterion 302.2.</td>
     </tr>
     <tr>
