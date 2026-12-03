@@ -362,7 +362,7 @@ The WCAG criteria below are applicable to the following standards:
     <tr>
       <td><a href="https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum">3.3.8 Accessible Authentication (Minimum)</a> (Level AA — WCAG 2.2)</td>
       <td>Supports</td>
-      <td>Password fields accept paste and work with password managers.</td>
+      <td>Password and verification code fields accept paste and work with password managers.</td>
     </tr>
     <tr>
       <td><a href="https://www.w3.org/TR/WCAG21/#status-messages">4.1.3 Status Messages</a> (Level AA — WCAG 2.1)</td>
@@ -758,7 +758,7 @@ EN 301 549 Clause 11 criteria that map to WCAG (11.1.1.1 through 11.4.1.3) are a
     <tr>
       <td>11.8.4 Repair assistance</td>
       <td>Does Not Support</td>
-      <td>Buffer does not help authors identify or repair accessibility issues in authored content. Alt text input is available, but the product does not warn when images lack alt text or prompt authors to fix accessibility issues before publishing.</td>
+      <td>Buffer does not check authored content for accessibility issues, so it cannot suggest repairs. For example, it does not warn when an image has no alt text.</td>
     </tr>
     <tr>
       <td>11.8.5 Templates</td>
